@@ -1,4 +1,5 @@
 {
+  "description": "Pipeline-stage scaffold intended for remote compression operations before transfer/indexing. Current fetch behavior is a placeholder.",
   "domainCategory": "Productivity",
   "subjectiveTechnologyElement": "Pipelines",
   "publisher": "BrainBoost Ltd.",
@@ -9,7 +10,7 @@
     {
       "type": "splitList",
       "title": "Compress Remote",
-      "text": "A Subjective data source for Compress Remote. This data source is currently a skeleton (fetch returns no items).",
+      "text": "Pipeline-stage scaffold intended for remote compression operations before transfer/indexing. Current fetch behavior is a placeholder.",
       "image": {
         "src": "/subjective_compress_remote_datasource/icon.svg",
         "alt": "Compress Remote icon"
